@@ -10,9 +10,9 @@ Le format des données sera en JSON
 
 `{date: "XX/XX/XXXX",
   id: XXXXXXXXXXX,
-  [{marque: France3, adresse: http://brand/img34Faz.jpg, rate:0.82},
-   {marque: France4, adresse: http://brand/img35Faz.jpg, rate:0.65},
-   {marque: France2, adresse: http://brand/img33Faz.jpg, rate:0.35},
+  [{marque: France3, adresse: "http://brand/img34Faz.jpg", rate:0.82},
+   {marque: France4, adresse: "http://brand/img35Faz.jpg", rate:0.65},
+   {marque: France2, adresse: "http://brand/img33Faz.jpg", rate:0.35},
    ...]
 }`
 
