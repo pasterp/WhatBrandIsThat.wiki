@@ -8,5 +8,15 @@ Le format des données sera en JSON
 Création d'une URL et appelle de la bibliothèque de communication sous-jacente donnée du SDK.
 Une fois que les données reçu, elles sont analysé et renvoyé. 
 
+Après avoir reçu une requête http POST /... contenant l'image envoyé par l'application en Base 64.
+Le serveur stocke l'image et renvoie une réponse 201 Created location: /... contenant le lien de l'image stocké.
+Envoi d'une requête GET /... avec l'URL du lien retourné précédemment par le serveur. 
 
-https://www.quora.com/Which-protocols-were-used-in-mobile-apps-to-connect-to-the-back-end-side
+un id; la date; 
+
+
+
+URL 
+
+Link source: 
+http://osamashabrez.com/client-server-communication-android-json/
