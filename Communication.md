@@ -7,6 +7,7 @@ Le format des données sera en JSON
 - Le serveur stocke l'image et renvoie une réponse 201 Created location: /... contenant le lien des images résultants stocké en Base de Donnée.
 - Envoi d'une requête GET /... avec l'URL du lien retourné précédemment par le serveur.
 - Réponse du serveur contenant la date, l'id, et une liste contenant (la marque, l'adresse et le pourcentage de probabilité de la l'image).
+
 `{date: "XX/XX/XXXX",
   id: XXXXXXXXXXX,
   [{marque: France3, adresse: http://brand/img34Faz.jpg, rate:0.82},
