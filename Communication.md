@@ -6,7 +6,8 @@ Le format des données sera en JSON
 - Après avoir reçu une requête http POST /... contenant l'image envoyé par l'application en Base 64.
 - Le serveur stocke l'image et renvoie une réponse 201 Created location: /... contenant le lien des images résultants stocké en Base de Donnée.
 - Envoi d'une requête GET /... avec l'URL du lien retourné précédemment par le serveur.
-- Réponse du serveur contenant la date, l'id, l'url et l'adresse de l'image.
+- Réponse du serveur contenant la date, l'id, l'url, marque et l'adresse de l'image.
+
 
 ![Communication App to Rest_Server](https://scontent-cdg2-1.xx.fbcdn.net/v/t1.15752-0/p480x480/51523831_337067196905555_8281252157110353920_n.png?_nc_cat=105&_nc_ht=scontent-cdg2-1.xx&oh=eb9f5b51ee08714a0a206e3a6ea98469&oe=5CBA3D57)
 
